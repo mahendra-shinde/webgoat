@@ -31,6 +31,9 @@ first thing that all hackers claim.*
 
 ![WebGoat](docs/images/webgoat.png)
 
+New to application security? Follow the [developer getting started guide](docs/getting-started.md)
+for a first exercise and suggested learning path.
+
 # Installation instructions:
 
 For more details check [the Contribution guide](/CONTRIBUTING.md)
